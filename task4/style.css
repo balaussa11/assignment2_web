@@ -1,0 +1,88 @@
+/* Общий стиль */
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #fff8e1; /* мягкий сливочно-жёлтый фон */
+  margin: 0;
+  padding: 0;
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Wrapper */
+#wrapper {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Header */
+#header {
+  background-color: #ffecb3; /* светлый сливочно-жёлтый */
+  padding: 20px 0;
+  font-size: 28px;
+  font-weight: bold;
+  color: #6d4c41; /* коричневатый текст для контраста */
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+/* Navbar */
+#navbar {
+  background-color: #ffe082; /* чуть насыщеннее */
+  padding: 10px 0;
+  margin: 15px 0;
+  border-radius: 10px;
+}
+
+#navbar a {
+  color: #6d4c41;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+#navbar a.active {
+  color: white;
+  background-color: #ffb74d;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+#navbar a:hover {
+  background-color: #ffd54f;
+  color: #6d4c41;
+}
+
+/* Контейнеры блоков */
+.container {
+  background-color: #fff3e0; /* мягкий сливочно-жёлтый оттенок */
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.container h1,
+.container h2 {
+  color: #ff8f00;
+}
+
+/* Списки */
+ul {
+  margin-left: 20px;
+}
+
+ul li {
+  margin-bottom: 5px;
+}
+
+/* Footer */
+#footer {
+  background-color: #ffecb3;
+  padding: 15px 0;
+  margin-top: 20px;
+  border-radius: 10px;
+  color: #6d4c41;
+}

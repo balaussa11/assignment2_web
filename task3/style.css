@@ -1,0 +1,118 @@
+/* Общие стили */
+body {
+  font-family: 'Roboto', sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+  color: #333;
+}
+
+/* Заголовок страницы */
+#page-heading {
+  color: #0077b6;
+  margin-bottom: 20px;
+}
+
+/* Таблица */
+table {
+  width: 80%;
+  margin: 0 auto 40px auto;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+th, td {
+  border: 1px solid #0077b6;
+  padding: 10px;
+}
+
+th {
+  background-color: #0096c7;
+  color: white;
+}
+
+tr:nth-child(even) td {
+  background-color: #e0f0ff;
+}
+
+.highlight-row td {
+  background-color: #ffd966;
+}
+
+/* Форма */
+.form-container {
+  width: 400px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.form-container label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container select,
+.form-container textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.form-container p {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+.btn-submit {
+  background-color: #0077b6;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #0096c7;
+}
+/* Навбар */
+#navbar {
+  background-color: #ffe082; /* тёплый сливочно-жёлтый */
+  text-align: center;
+  padding: 12px 0;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+#navbar a {
+  color: #6d4c41; /* коричневый текст */
+  padding: 12px 20px;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+#navbar a:hover {
+  background-color: #ffd54f; /* ярче жёлтый при наведении */
+  color: #4e342e;
+}
+
+#navbar a.active {
+  background-color: #ffb74d; /* оранжево-жёлтый для активного */
+  color: white;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task 3 - Table and Form</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Wrapper для всей страницы -->
+  <div id="wrapper">
+
+    
+
+    <!-- Навигация -->
+    <div id="navbar">
+      <a href="../task1/index.html">Task 1</a>
+      <a href="../task2/index.html">Task 2</a>
+      <a href="../task3/index.html" class="active">Task 3</a>
+      <a href="../task4/index.html">Task 4</a>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="box" id="sidebar">
+      <h3>Menu</h3>
+      <ul>
+        <li><a href="#grades">Grades Table</a></li>
+        <li><a href="#feedback">Feedback Form</a></li>
+      </ul>
+    </div>
+
+    <!-- Main content -->
+    <div class="box" id="content">
+
+      <!-- Заголовок таблицы -->
+      <h1 id="page-heading">Student Grades</h1>
+
+      <!-- Таблица -->
+      <table id="grades">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Grade</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td rowspan="2">Alice</td>
+            <td>Math</td>
+            <td>A</td>
+          </tr>
+          <tr>
+            <td>Science</td>
+            <td>B+</td>
+          </tr>
+          <tr class="highlight-row">
+            <td>Bob</td>
+            <td>History</td>
+            <td>A-</td>
+          </tr>
+          <tr>
+            <td>Charlie</td>
+            <td>English</td>
+            <td>B</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- Форма обратной связи -->
+      <div class="form-container" id="feedback">
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="role">Role:</label>
+          <select id="role" name="role">
+            <option value="student">Student</option>
+            <option value="teacher">Teacher</option>
+            <option value="other">Other</option>
+          </select>
+
+          <p>Do you like this course?</p>
+          <label><input type="radio" name="like-course" value="yes"> Yes</label>
+          <label><input type="radio" name="like-course" value="no"> No</label>
+
+          <label for="comments">Comments:</label>
+          <textarea id="comments" name="comments" rows="4"></textarea>
+
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+      </div>
+
+    </div>
+
+    <div style="clear: both;"></div>
+
+  </div>
+
+  <!-- Footer -->
+  <div id="footer">
+    &copy; 2025 My Website
+  </div>
+
+</body>
+</html>
